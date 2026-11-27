@@ -1,0 +1,23 @@
+# Secrets — never commit
+.env
+makefun-keypair.json
+
+# Kit and downloaded materials
+best-flight-game-*/
+skill.md
+requirements.json
+task.md
+
+# Test scripts
+test-game.js
+test-play.js
+
+# Output directories
+flight-game/out/
+flight-game/out1/
+flight-game/out2/
+
+# Node
+node_modules/
+*.log
+.DS_Store
